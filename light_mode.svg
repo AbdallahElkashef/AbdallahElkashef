@@ -1,4 +1,3 @@
-<?xml version='1.0' encoding='UTF-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,monospace" width="985px" height="530px" font-size="16px">
 <style>
 @font-face {
@@ -15,7 +14,7 @@ size-adjust: 109%;
 .cc {fill: #8c959f;}
 text, tspan {white-space: pre;}
 </style>
-<rect width="985px" height="530px" fill="#f6f8fa" rx="15"/>
+<rect width="985px" height="530px" fill="#f6f8fa" rx="15" />
 <text x="15" y="30" fill="#24292f" class="ascii" font-size="8px">
 <tspan x="15" y="30">                                                                          </tspan>
 <tspan x="15" y="40">                               ,,,,                                       </tspan>
@@ -70,11 +69,11 @@ text, tspan {white-space: pre;}
 <tspan x="390" y="50" class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ............................ </tspan><tspan class="value">Windows 11, Linux (ROS 2)</tspan>
 <tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Focus</tspan>:<tspan class="cc"> ........... </tspan><tspan class="value">AI, Machine Learning, Robotics Software</tspan>
 <tspan x="390" y="90" class="cc">. </tspan><tspan class="key">Degree</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">B.Sc. Mechatronics &amp; Robotics</tspan>
-<tspan x="390" y="110" class="cc">. </tspan><tspan class="key">Research</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">Data-Driven Control, Simulation</tspan>
+<tspan x="390" y="110" class="cc">. </tspan><tspan class="key">Research</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">Data-Driven Control, Simulation</tspan>
 <tspan x="390" y="130" class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="value">VS Code, JupyterLab, Overleaf</tspan>
 <tspan x="390" y="150" class="cc">. </tspan>
 <tspan x="390" y="170" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:<tspan class="cc"> ........ </tspan><tspan class="value">Python, C++, Julia, MATLAB</tspan>
-<tspan x="390" y="190" class="cc">. </tspan><tspan class="key">Frameworks</tspan>.<tspan class="key">AI</tspan>:<tspan class="cc"> ...... </tspan><tspan class="value">PyTorch, Scikit-Learn, CUDA</tspan>
+<tspan x="390" y="190" class="cc">. </tspan><tspan class="key">Frameworks</tspan>.<tspan class="key">AI</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">PyTorch, Scikit-Learn, CUDA</tspan>
 <tspan x="390" y="210" class="cc">. </tspan><tspan class="key">Frameworks</tspan>.<tspan class="key">Robotics</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">ROS 2, MuJoCo, Pinocchio, Gazebo</tspan>
 <tspan x="390" y="230" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Real</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="value">Arabic, English</tspan>
 <tspan x="390" y="250" class="cc">. </tspan>
