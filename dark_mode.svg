@@ -69,7 +69,7 @@ text, tspan {white-space: pre;}
 <tspan x="390" y="30">abdallah@elkashef ------------------------------------------</tspan>
 <tspan x="390" y="50" class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ............................ </tspan><tspan class="value">Windows 11, Linux (ROS 2)</tspan><tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Focus</tspan>:<tspan class="cc"> ........... </tspan><tspan class="value">AI, Machine Learning, Robotics Software</tspan>
 <tspan x="390" y="90" class="cc">. </tspan><tspan class="key">Degree</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">B.Sc. Mechatronics &amp; Robotics</tspan>
-<tspan x="390" y="110" class="cc">. </tspan><tspan class="key">Research</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">Data-Driven Control, RL, Simulation</tspan>
+<tspan x="390" y="110" class="cc">. </tspan><tspan class="key">Research</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">Data-Driven Control, Simulation</tspan>
 <tspan x="390" y="130" class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="value">VS Code, JupyterLab, Overleaf</tspan>
 <tspan x="390" y="150" class="cc">. </tspan>
 <tspan x="390" y="170" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:<tspan class="cc"> ........ </tspan><tspan class="value">Python, C++, Julia, MATLAB</tspan>
