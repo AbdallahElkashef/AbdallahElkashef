@@ -28,14 +28,16 @@
 
 <table width="100%">
   <tr>
-    <td width="50%" align="center">
+    <td width="50%" align="center" valign="middle">
       <br>
+      <img src="assets/akt_logo.png" height="54" alt="Al-Khawarizmi Hackathon" />
+      <br><br>
       <img src="https://img.shields.io/badge/NATIONAL_PODIUM-AKT_2026-F0883E?style=flat-square&labelColor=161b22" alt="AKT 2026" />
       <h3>2nd Runner-Up in Egypt</h3>
       <sub>Team Leader (GTA 7) · CUDA / cuBLAS &amp; Julia HPC</sub>
       <br><br>
     </td>
-    <td width="50%" align="center">
+    <td width="50%" align="center" valign="middle">
       <br>
       <img src="https://img.shields.io/badge/GLOBAL_TOP_5-ROBORACER-58A6FF?style=flat-square&labelColor=161b22" alt="RoboRacer" />
       <h3>5th Place Globally</h3>
@@ -44,16 +46,20 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center">
+    <td width="50%" align="center" valign="middle">
       <br>
+      <img src="assets/aun_eng_logo.png" height="54" alt="Faculty of Engineering, Assiut University" />
+      <br><br>
       <img src="https://img.shields.io/badge/HONORS-ASSIUT_UNIVERSITY-3FB950?style=flat-square&labelColor=161b22" alt="Assiut University" />
-      <h3>3.40 GPA · Rank 8th</h3>
+      <h3>3.40 / 4.0 GPA</h3>
       <sub>B.Sc. Mechatronics &amp; Robotics · Outstanding Student (2023-2025)</sub>
       <br><br>
     </td>
-    <td width="50%" align="center">
+    <td width="50%" align="center" valign="middle">
       <br>
-      <img src="https://img.shields.io/badge/AI_INTERNSHIP-SAMSUNG_AI701-A371F7?style=flat-square&labelColor=161b22" alt="Samsung AI701" />
+      <img src="assets/sic_logo.png" height="54" alt="Samsung Innovation Campus" />
+      <br><br>
+      <img src="https://img.shields.io/badge/AI_INTERNSHIP-SAMSUNG_INNOVATION_CAMPUS-A371F7?style=flat-square&labelColor=161b22" alt="Samsung Innovation Campus" />
       <h3>260+ Hour AI Track</h3>
       <sub>Fine-Tuned RoBERTa NLP · Streamlit Deployment</sub>
       <br><br>
