@@ -171,3 +171,21 @@
 <div align="center">
   <img src="koi/koi.gif" width="300" alt="My Git Koi" />
 </div>
+
+---
+
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2200&pause=4400&color=F0883E&vCenter=true&width=640&height=48&lines=%3E_+Contribution+Activity;%3E_+Commit+Invaders+%26+Git+Koi" alt="Contribution Activity" />
+</p>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbdallahElkashef/AbdallahElkashef/output/commit-invaders-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbdallahElkashef/AbdallahElkashef/output/commit-invaders.svg" />
+    <img alt="Commit Invaders" src="https://raw.githubusercontent.com/AbdallahElkashef/AbdallahElkashef/output/commit-invaders-dark.svg" />
+  </picture>
+
+  <br><br>
+
+  <img src="koi/koi.gif" width="300" alt="My Git Koi" />
+</div>
