@@ -23,19 +23,55 @@
 ---
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2200&pause=3500&color=F0883E&vCenter=true&width=520&height=40&lines=%3E_+Achievements+%26+Highlights;%3E_+National+%26+Global+Milestones" alt="Achievements & Highlights" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2200&pause=3500&color=F0883E&vCenter=true&width=640&height=48&lines=%3E_+Achievements+%26+Highlights;%3E_+National+%26+Global+Milestones" alt="Achievements & Highlights" />
 </p>
 
-- **2nd Runner-Up in Egypt | Al-Khawarizmi Tour (AKT 2026) Hackathon:** Led Team GTA 7 across a 5-week national competition in HPC, AI, Data Analysis, and Quantum Computing, engineering CUDA/cuBLAS batched GEMM kernels and FP32/FP64 Tile Cholesky factorization in Julia on remote AutoHPC systems.
-- **5th Place Globally | RoboRacer Sim Racing League (Assiut Motorsport):** Built a dual-loop PID control system in ROS 2 integrating simulated LiDAR and cameras for autonomous lane keeping and speed regulation.
-- **B.Sc. in Mechatronics & Robotics Engineering | Assiut University (2026):** Graduated with a **3.40 / 4.0 GPA**, **Ranked 8th in Department**, and awarded **Outstanding Student (2023-2025)**.
-- **AI Intern (AI701) | Samsung Innovation Campus:** Completed a 260+ hour intensive AI track from exploratory data analysis to deploying a fine-tuned RoBERTa sentiment analysis NLP GUI via Streamlit.
-- **Certified SOLIDWORKS Associate (CSWA) & ASME Onboarding Lead:** Directed technical training at ASME Assiut Student Section and authored CAD onboarding documentation and tutorial playlists.
+<table width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <br>
+      <img src="https://img.shields.io/badge/NATIONAL_PODIUM-AKT_2026-F0883E?style=flat-square&labelColor=161b22" alt="AKT 2026" />
+      <h3>2nd Runner-Up in Egypt</h3>
+      <sub>Team Leader (GTA 7) · CUDA / cuBLAS &amp; Julia HPC</sub>
+      <br><br>
+    </td>
+    <td width="50%" align="center">
+      <br>
+      <img src="https://img.shields.io/badge/GLOBAL_TOP_5-ROBORACER-58A6FF?style=flat-square&labelColor=161b22" alt="RoboRacer" />
+      <h3>5th Place Globally</h3>
+      <sub>Assiut Motorsport · ROS 2 Dual-Loop PID Racing</sub>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <br>
+      <img src="https://img.shields.io/badge/HONORS-ASSIUT_UNIVERSITY-3FB950?style=flat-square&labelColor=161b22" alt="Assiut University" />
+      <h3>3.40 GPA · Rank 8th</h3>
+      <sub>B.Sc. Mechatronics &amp; Robotics · Outstanding Student (2023-2025)</sub>
+      <br><br>
+    </td>
+    <td width="50%" align="center">
+      <br>
+      <img src="https://img.shields.io/badge/AI_INTERNSHIP-SAMSUNG_AI701-A371F7?style=flat-square&labelColor=161b22" alt="Samsung AI701" />
+      <h3>260+ Hour AI Track</h3>
+      <sub>Fine-Tuned RoBERTa NLP · Streamlit Deployment</sub>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://img.shields.io/badge/CERTIFIED-SOLIDWORKS_CSWA-0078D4?style=flat-square&labelColor=161b22" alt="CSWA" />
+      &nbsp;&nbsp;
+      <img src="https://img.shields.io/badge/LEADERSHIP-ASME_ONBOARDING_LEAD-F0883E?style=flat-square&labelColor=161b22" alt="ASME Onboarding Lead" />
+    </td>
+  </tr>
+</table>
 
 ---
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2200&pause=3800&color=F0883E&vCenter=true&width=520&height=40&lines=%3E_+Featured+Engineering+Projects;%3E_+Robotics%2C+HPC+%26+Deep+Learning" alt="Featured Engineering Projects" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2200&pause=3800&color=F0883E&vCenter=true&width=640&height=48&lines=%3E_+Featured+Engineering+Projects;%3E_+Robotics%2C+HPC+%26+Deep+Learning" alt="Featured Engineering Projects" />
 </p>
 
 | Project | Domain | Key Engineering Result |
@@ -48,7 +84,7 @@
 | [**Hybrid-Liquid-Level-Control**](https://github.com/AbdallahElkashef/Hybrid-Liquid-Level-Control) | Control Systems | Arduino-based 2nd-order feedforward + closed-loop PID controller with ultrasonic, flow, and float sensors for active disturbance rejection. |
 
 <details>
-<summary><b>Additional Academic & Hardware Projects</b></summary>
+<summary><b>Additional Academic &amp; Hardware Projects</b></summary>
 <br>
 
 - **6-DOF PUMA 560 Manipulator Modeling:** Led a 4-member team implementing John Craig's algebraic inverse kinematics in Python alongside Jacobian analysis, trajectory planning, and dynamics via Peter Corke's Robotics Toolbox.
@@ -62,70 +98,70 @@
 ---
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2200&pause=4100&color=F0883E&vCenter=true&width=520&height=40&lines=%3E_+Tech+Stack+%26+Tools;%3E_+Languages%2C+AI%2C+Robotics+%26+CAD" alt="Tech Stack & Tools" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2200&pause=4100&color=F0883E&vCenter=true&width=640&height=48&lines=%3E_+Tech+Stack+%26+Tools;%3E_+Languages%2C+AI%2C+Robotics+%26+CAD" alt="Tech Stack & Tools" />
 </p>
 
 <p>
-  <img src="assets/anim_languages.svg" height="32" alt="" />&nbsp;
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=1800&pause=5000&color=58A6FF&vCenter=true&width=380&height=32&lines=%2F%2F+Languages+%26+HPC" alt="Languages & HPC" />
+  <img src="assets/anim_languages.svg" height="46" width="46" alt="" />&nbsp;&nbsp;
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=1800&pause=5000&color=58A6FF&vCenter=true&width=420&height=46&lines=%2F%2F+Languages+%26+HPC" alt="Languages & HPC" />
 </p>
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="48" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" height="48" alt="C++" title="C++" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" height="48" alt="C" title="C" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/julia/julia-original.svg" height="48" alt="Julia" title="Julia" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/nvidia/76B900" height="48" alt="CUDA / NVIDIA" title="CUDA / NVIDIA" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matlab/matlab-original.svg" height="48" alt="MATLAB" title="MATLAB" />
-</p>
-
-<br>
-
-<p>
-  <img src="assets/anim_ai.svg" height="32" alt="" />&nbsp;
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=1800&pause=5400&color=58A6FF&vCenter=true&width=380&height=32&lines=%2F%2F+AI%2C+ML+%26+Data+Science" alt="AI, ML & Data Science" />
-</p>
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" height="48" alt="PyTorch" title="PyTorch" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="48" alt="Scikit-Learn" title="Scikit-Learn" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" height="48" alt="OpenCV" title="OpenCV" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="48" alt="NumPy" title="NumPy" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/pandas/58A6FF" height="48" alt="Pandas" title="Pandas" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/scipy/4B8BBE" height="48" alt="SciPy" title="SciPy" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/huggingface/FF9D00" height="48" alt="Hugging Face" title="Hugging Face" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" height="48" alt="Streamlit" title="Streamlit" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/jupyter/F37626" height="48" alt="Jupyter" title="Jupyter" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="52" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" height="52" alt="C++" title="C++" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" height="52" alt="C" title="C" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/julia/julia-original.svg" height="52" alt="Julia" title="Julia" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/nvidia/76B900" height="52" alt="CUDA / NVIDIA" title="CUDA / NVIDIA" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matlab/matlab-original.svg" height="52" alt="MATLAB" title="MATLAB" />
 </p>
 
 <br>
 
 <p>
-  <img src="assets/anim_robotics.svg" height="32" alt="" />&nbsp;
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=1800&pause=5800&color=58A6FF&vCenter=true&width=420&height=32&lines=%2F%2F+Robotics%2C+Simulation+%26+Control" alt="Robotics, Simulation & Control" />
+  <img src="assets/anim_ai.svg" height="46" width="46" alt="" />&nbsp;&nbsp;
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=1800&pause=5400&color=58A6FF&vCenter=true&width=460&height=46&lines=%2F%2F+AI%2C+ML+%26+Data+Science" alt="AI, ML & Data Science" />
 </p>
 <p>
-  <img src="https://cdn.simpleicons.org/ros/58A6FF" height="48" alt="ROS 2" title="ROS 2" />&nbsp;&nbsp;&nbsp;
-  <img src="assets/gazebo.svg" height="48" alt="Gazebo" title="Gazebo" />&nbsp;&nbsp;&nbsp;
-  <img src="assets/mujoco.svg" height="48" alt="MuJoCo" title="MuJoCo" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" height="48" alt="Arduino" title="Arduino" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/labview/labview-original.svg" height="48" alt="LabVIEW" title="LabVIEW" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/siemens/009999" height="48" alt="Siemens PLCs" title="Siemens PLCs" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" height="52" alt="PyTorch" title="PyTorch" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="52" alt="Scikit-Learn" title="Scikit-Learn" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" height="52" alt="OpenCV" title="OpenCV" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="52" alt="NumPy" title="NumPy" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/pandas/58A6FF" height="52" alt="Pandas" title="Pandas" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/scipy/4B8BBE" height="52" alt="SciPy" title="SciPy" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/huggingface/FF9D00" height="52" alt="Hugging Face" title="Hugging Face" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" height="52" alt="Streamlit" title="Streamlit" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/jupyter/F37626" height="52" alt="Jupyter" title="Jupyter" />
 </p>
 
 <br>
 
 <p>
-  <img src="assets/anim_platforms.svg" height="32" alt="" />&nbsp;
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=1800&pause=6200&color=58A6FF&vCenter=true&width=380&height=32&lines=%2F%2F+Platforms%2C+IDEs+%26+CAD" alt="Platforms, IDEs & CAD" />
+  <img src="assets/anim_robotics.svg" height="46" width="46" alt="" />&nbsp;&nbsp;
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=1800&pause=5800&color=58A6FF&vCenter=true&width=560&height=46&lines=%2F%2F+Robotics%2C+Simulation+%26+Control" alt="Robotics, Simulation & Control" />
 </p>
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="48" alt="Linux" title="Linux" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" height="48" alt="Ubuntu" title="Ubuntu" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" height="48" alt="Windows 11" title="Windows 11" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="48" alt="VS Code" title="VS Code" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="48" alt="Git" title="Git" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/github/8B949E" height="48" alt="GitHub" title="GitHub" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" height="48" alt="GitHub Actions" title="GitHub Actions" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/deepnote/3793EF" height="48" alt="Deepnote" title="Deepnote" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/dassaultsystemes/0078D4" height="48" alt="SolidWorks (Dassault Systèmes)" title="SolidWorks" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/autodesk/0696D7" height="48" alt="AutoCAD (Autodesk)" title="AutoCAD" />
+  <img src="https://cdn.simpleicons.org/ros/58A6FF" height="52" alt="ROS 2" title="ROS 2" />&nbsp;&nbsp;&nbsp;
+  <img src="assets/gazebo.svg" height="52" alt="Gazebo" title="Gazebo" />&nbsp;&nbsp;&nbsp;
+  <img src="assets/mujoco.svg" height="52" alt="MuJoCo" title="MuJoCo" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" height="52" alt="Arduino" title="Arduino" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/labview/labview-original.svg" height="52" alt="LabVIEW" title="LabVIEW" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/siemens/009999" height="52" alt="Siemens PLCs" title="Siemens PLCs" />
+</p>
+
+<br>
+
+<p>
+  <img src="assets/anim_platforms.svg" height="46" width="46" alt="" />&nbsp;&nbsp;
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=1800&pause=6200&color=58A6FF&vCenter=true&width=460&height=46&lines=%2F%2F+Platforms%2C+IDEs+%26+CAD" alt="Platforms, IDEs & CAD" />
+</p>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="52" alt="Linux" title="Linux" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" height="52" alt="Ubuntu" title="Ubuntu" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" height="52" alt="Windows 11" title="Windows 11" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="52" alt="VS Code" title="VS Code" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="52" alt="Git" title="Git" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/github/8B949E" height="52" alt="GitHub" title="GitHub" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" height="52" alt="GitHub Actions" title="GitHub Actions" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/deepnote/3793EF" height="52" alt="Deepnote" title="Deepnote" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/dassaultsystemes/0078D4" height="52" alt="SolidWorks (Dassault Systèmes)" title="SolidWorks" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/autodesk/0696D7" height="52" alt="AutoCAD (Autodesk)" title="AutoCAD" />
 </p>
