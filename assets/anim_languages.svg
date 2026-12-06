@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <style>
+    .bg { fill: #161b22; stroke: #30363d; stroke-width: 1.5; }
+    text { font-family: Consolas, monospace; font-weight: 700; font-size: 13px; text-anchor: middle; dominant-baseline: central; }
+    .t1 { fill: #FFD43B; animation: cycle 6s infinite 0s; }
+    .t2 { fill: #659AD2; animation: cycle 6s infinite -4.5s; }
+    .t3 { fill: #9558B2; animation: cycle 6s infinite -3s; }
+    .t4 { fill: #76B900; animation: cycle 6s infinite -1.5s; }
+    @keyframes cycle {
+      0%, 19% { opacity: 1; }
+      24%, 95% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+  </style>
+  <rect class="bg" x="1" y="1" width="34" height="34" rx="8"/>
+  <text class="t1" x="18" y="18">PY</text>
+  <text class="t2" x="18" y="18">C++</text>
+  <text class="t3" x="18" y="18">JL</text>
+  <text class="t4" x="18" y="18">GPU</text>
+</svg>
