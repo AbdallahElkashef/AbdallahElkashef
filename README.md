@@ -165,13 +165,6 @@
   <img src="https://cdn.simpleicons.org/autodesk/0696D7" height="52" alt="AutoCAD (Autodesk)" title="AutoCAD" />
 </p>
 
-
----
-
-<div align="center">
-  <img src="koi/koi.gif" width="300" alt="My Git Koi" />
-</div>
-
 ---
 
 <p>
