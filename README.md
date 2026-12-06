@@ -41,7 +41,7 @@
       <br>
       <img src="https://img.shields.io/badge/GLOBAL_TOP_5-ROBORACER-58A6FF?style=flat-square&labelColor=161b22" alt="RoboRacer" />
       <h3>5th Place Globally</h3>
-      <sub>Assiut Motorsport · ROS 2 Dual-Loop PID Racing</sub>
+      <sub>Assiut Motorsport</sub>
       <br><br>
     </td>
   </tr>
@@ -61,15 +61,8 @@
       <br><br>
       <img src="https://img.shields.io/badge/AI_INTERNSHIP-SAMSUNG_INNOVATION_CAMPUS-A371F7?style=flat-square&labelColor=161b22" alt="Samsung Innovation Campus" />
       <h3>260+ Hour AI Track</h3>
-      <sub>Fine-Tuned RoBERTa NLP · Streamlit Deployment</sub>
+      <sub>Fine-Tuned RoBERTa NLP</sub>
       <br><br>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://img.shields.io/badge/CERTIFIED-SOLIDWORKS_CSWA-0078D4?style=flat-square&labelColor=161b22" alt="CSWA" />
-      &nbsp;&nbsp;
-      <img src="https://img.shields.io/badge/LEADERSHIP-ASME_ONBOARDING_LEAD-F0883E?style=flat-square&labelColor=161b22" alt="ASME Onboarding Lead" />
     </td>
   </tr>
 </table>
