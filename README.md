@@ -66,7 +66,8 @@
 </p>
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=1800&pause=5000&color=58A6FF&vCenter=true&width=420&height=30&lines=%2F%2F+Languages+%26+HPC" alt="Languages & HPC" />
+  <img src="assets/anim_languages.svg" height="32" alt="" />&nbsp;
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=1800&pause=5000&color=58A6FF&vCenter=true&width=380&height=32&lines=%2F%2F+Languages+%26+HPC" alt="Languages & HPC" />
 </p>
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="48" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;
@@ -80,7 +81,8 @@
 <br>
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=1800&pause=5400&color=58A6FF&vCenter=true&width=420&height=30&lines=%2F%2F+AI%2C+ML+%26+Data+Science" alt="AI, ML & Data Science" />
+  <img src="assets/anim_ai.svg" height="32" alt="" />&nbsp;
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=1800&pause=5400&color=58A6FF&vCenter=true&width=380&height=32&lines=%2F%2F+AI%2C+ML+%26+Data+Science" alt="AI, ML & Data Science" />
 </p>
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" height="48" alt="PyTorch" title="PyTorch" />&nbsp;&nbsp;&nbsp;
@@ -91,18 +93,19 @@
   <img src="https://cdn.simpleicons.org/scipy/4B8BBE" height="48" alt="SciPy" title="SciPy" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/huggingface/FF9D00" height="48" alt="Hugging Face" title="Hugging Face" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" height="48" alt="Streamlit" title="Streamlit" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" height="48" alt="FastAPI" title="FastAPI" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/jupyter/F37626" height="48" alt="Jupyter" title="Jupyter" />
 </p>
 
 <br>
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=1800&pause=5800&color=58A6FF&vCenter=true&width=420&height=30&lines=%2F%2F+Robotics%2C+Simulation+%26+Control" alt="Robotics, Simulation & Control" />
+  <img src="assets/anim_robotics.svg" height="32" alt="" />&nbsp;
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=1800&pause=5800&color=58A6FF&vCenter=true&width=420&height=32&lines=%2F%2F+Robotics%2C+Simulation+%26+Control" alt="Robotics, Simulation & Control" />
 </p>
 <p>
   <img src="https://cdn.simpleicons.org/ros/58A6FF" height="48" alt="ROS 2" title="ROS 2" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/gazebo/F58113" height="48" alt="Gazebo" title="Gazebo" />&nbsp;&nbsp;&nbsp;
+  <img src="assets/gazebo.svg" height="48" alt="Gazebo" title="Gazebo" />&nbsp;&nbsp;&nbsp;
+  <img src="assets/mujoco.svg" height="48" alt="MuJoCo" title="MuJoCo" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" height="48" alt="Arduino" title="Arduino" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/labview/labview-original.svg" height="48" alt="LabVIEW" title="LabVIEW" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/siemens/009999" height="48" alt="Siemens PLCs" title="Siemens PLCs" />
@@ -111,7 +114,8 @@
 <br>
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=1800&pause=6200&color=58A6FF&vCenter=true&width=420&height=30&lines=%2F%2F+Platforms%2C+IDEs+%26+CAD" alt="Platforms, IDEs & CAD" />
+  <img src="assets/anim_platforms.svg" height="32" alt="" />&nbsp;
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=1800&pause=6200&color=58A6FF&vCenter=true&width=380&height=32&lines=%2F%2F+Platforms%2C+IDEs+%26+CAD" alt="Platforms, IDEs & CAD" />
 </p>
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="48" alt="Linux" title="Linux" />&nbsp;&nbsp;&nbsp;
@@ -121,9 +125,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="48" alt="Git" title="Git" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/github/8B949E" height="48" alt="GitHub" title="GitHub" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" height="48" alt="GitHub Actions" title="GitHub Actions" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/overleaf/47A141" height="48" alt="Overleaf" title="Overleaf" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/latex/008080" height="48" alt="LaTeX" title="LaTeX" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" height="48" alt="SQLite" title="SQLite" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/deepnote/3793EF" height="48" alt="Deepnote" title="Deepnote" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/dassaultsystemes/0078D4" height="48" alt="SolidWorks (Dassault Systèmes)" title="SolidWorks" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/autodesk/0696D7" height="48" alt="AutoCAD (Autodesk)" title="AutoCAD" />
