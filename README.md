@@ -8,21 +8,23 @@
   <br><br>
 
   <a href="https://www.linkedin.com/in/abdallah-elkashef" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" />
+    <img src="https://skillicons.dev/icons?i=linkedin" height="44" alt="LinkedIn" title="LinkedIn" />
   </a>
-  &nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;
   <a href="mailto:eng.abdallah.amr.elkashef@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email" />
+    <img src="https://skillicons.dev/icons?i=gmail" height="44" alt="Email" title="Email" />
   </a>
-  &nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;
   <a href="https://discord.com/users/1322627359240749061" target="_blank">
-    <img src="https://skillicons.dev/icons?i=discord" height="40" alt="Discord" />
+    <img src="https://skillicons.dev/icons?i=discord" height="44" alt="Discord" title="Discord" />
   </a>
 </div>
 
 ---
 
-### Achievements & Highlights
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2200&pause=3500&color=F0883E&vCenter=true&width=520&height=40&lines=%3E_+Achievements+%26+Highlights;%3E_+National+%26+Global+Milestones" alt="Achievements & Highlights" />
+</p>
 
 - **2nd Runner-Up in Egypt | Al-Khawarizmi Tour (AKT 2026) Hackathon:** Led Team GTA 7 across a 5-week national competition in HPC, AI, Data Analysis, and Quantum Computing, engineering CUDA/cuBLAS batched GEMM kernels and FP32/FP64 Tile Cholesky factorization in Julia on remote AutoHPC systems.
 - **5th Place Globally | RoboRacer Sim Racing League (Assiut Motorsport):** Built a dual-loop PID control system in ROS 2 integrating simulated LiDAR and cameras for autonomous lane keeping and speed regulation.
@@ -32,7 +34,9 @@
 
 ---
 
-### Featured Engineering Projects
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2200&pause=3800&color=F0883E&vCenter=true&width=520&height=40&lines=%3E_+Featured+Engineering+Projects;%3E_+Robotics%2C+HPC+%26+Deep+Learning" alt="Featured Engineering Projects" />
+</p>
 
 | Project | Domain | Key Engineering Result |
 | :--- | :--- | :--- |
@@ -57,63 +61,70 @@
 
 ---
 
-### Tech Stack & Tools
-
-**Languages & High-Performance Computing**
-
 <p>
-  <img src="https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
-  <img src="https://img.shields.io/badge/C%2B%2B-161b22?style=for-the-badge&logo=cplusplus&logoColor=659AD2" alt="C++" />
-  <img src="https://img.shields.io/badge/C-161b22?style=for-the-badge&logo=c&logoColor=A8B9CC" alt="C" />
-  <img src="https://img.shields.io/badge/Julia-161b22?style=for-the-badge&logo=julia&logoColor=9558B2" alt="Julia" />
-  <img src="https://img.shields.io/badge/CUDA-161b22?style=for-the-badge&logo=nvidia&logoColor=76B900" alt="CUDA" />
-  <img src="https://img.shields.io/badge/MATLAB-161b22?style=for-the-badge" alt="MATLAB" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2200&pause=4100&color=F0883E&vCenter=true&width=520&height=40&lines=%3E_+Tech+Stack+%26+Tools;%3E_+Languages%2C+AI%2C+Robotics+%26+CAD" alt="Tech Stack & Tools" />
 </p>
 
-**AI, Machine Learning & Data Science**
-
 <p>
-  <img src="https://img.shields.io/badge/PyTorch-161b22?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-161b22?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="Scikit-Learn" />
-  <img src="https://img.shields.io/badge/OpenCV-161b22?style=for-the-badge&logo=opencv&logoColor=5C8AE6" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/NumPy-161b22?style=for-the-badge&logo=numpy&logoColor=4DABCF" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-161b22?style=for-the-badge&logo=pandas&logoColor=a5d6ff" alt="Pandas" />
-  <img src="https://img.shields.io/badge/SciPy-161b22?style=for-the-badge&logo=scipy&logoColor=8CAAE6" alt="SciPy" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-161b22?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/Streamlit-161b22?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/FastAPI-161b22?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Jupyter-161b22?style=for-the-badge&logo=jupyter&logoColor=F37626" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/Power%20BI-161b22?style=for-the-badge" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Tableau-161b22?style=for-the-badge" alt="Tableau" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=1800&pause=5000&color=58A6FF&vCenter=true&width=420&height=30&lines=%2F%2F+Languages+%26+HPC" alt="Languages & HPC" />
+</p>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="48" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" height="48" alt="C++" title="C++" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" height="48" alt="C" title="C" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/julia/julia-original.svg" height="48" alt="Julia" title="Julia" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/nvidia/76B900" height="48" alt="CUDA / NVIDIA" title="CUDA / NVIDIA" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matlab/matlab-original.svg" height="48" alt="MATLAB" title="MATLAB" />
 </p>
 
-**Robotics, Simulation & Control**
+<br>
 
 <p>
-  <img src="https://img.shields.io/badge/ROS%202-161b22?style=for-the-badge&logo=ros&logoColor=FFFFFF" alt="ROS 2" />
-  <img src="https://img.shields.io/badge/Gazebo-161b22?style=for-the-badge&logo=gazebo&logoColor=F58113" alt="Gazebo" />
-  <img src="https://img.shields.io/badge/MuJoCo-161b22?style=for-the-badge" alt="MuJoCo" />
-  <img src="https://img.shields.io/badge/Pinocchio-161b22?style=for-the-badge" alt="Pinocchio" />
-  <img src="https://img.shields.io/badge/Arduino-161b22?style=for-the-badge&logo=arduino&logoColor=00979D" alt="Arduino" />
-  <img src="https://img.shields.io/badge/LabVIEW-161b22?style=for-the-badge&logo=labview&logoColor=FFDB00" alt="LabVIEW" />
-  <img src="https://img.shields.io/badge/Siemens%20PLCs-161b22?style=for-the-badge&logo=siemens&logoColor=00CCCC" alt="Siemens PLCs" />
-  <img src="https://img.shields.io/badge/TIA%20Portal-161b22?style=for-the-badge" alt="TIA Portal" />
-  <img src="https://img.shields.io/badge/Factory%20I%2FO-161b22?style=for-the-badge" alt="Factory I/O" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=1800&pause=5400&color=58A6FF&vCenter=true&width=420&height=30&lines=%2F%2F+AI%2C+ML+%26+Data+Science" alt="AI, ML & Data Science" />
+</p>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" height="48" alt="PyTorch" title="PyTorch" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="48" alt="Scikit-Learn" title="Scikit-Learn" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" height="48" alt="OpenCV" title="OpenCV" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="48" alt="NumPy" title="NumPy" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/pandas/58A6FF" height="48" alt="Pandas" title="Pandas" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/scipy/4B8BBE" height="48" alt="SciPy" title="SciPy" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/huggingface/FF9D00" height="48" alt="Hugging Face" title="Hugging Face" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" height="48" alt="Streamlit" title="Streamlit" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" height="48" alt="FastAPI" title="FastAPI" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/jupyter/F37626" height="48" alt="Jupyter" title="Jupyter" />
 </p>
 
-**Platforms, CAD & Developer Workflow**
+<br>
 
 <p>
-  <img src="https://img.shields.io/badge/Linux-161b22?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
-  <img src="https://img.shields.io/badge/Ubuntu-161b22?style=for-the-badge&logo=ubuntu&logoColor=E95420" alt="Ubuntu" />
-  <img src="https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-161b22?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/VS%20Code-161b22?style=for-the-badge" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Overleaf-161b22?style=for-the-badge&logo=overleaf&logoColor=47A141" alt="Overleaf" />
-  <img src="https://img.shields.io/badge/LaTeX-161b22?style=for-the-badge&logo=latex&logoColor=FFFFFF" alt="LaTeX" />
-  <img src="https://img.shields.io/badge/SQLite-161b22?style=for-the-badge&logo=sqlite&logoColor=58A6FF" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Deepnote-161b22?style=for-the-badge&logo=deepnote&logoColor=3793EF" alt="Deepnote" />
-  <img src="https://img.shields.io/badge/SolidWorks%20(CSWA)-161b22?style=for-the-badge&logo=dassaultsystemes&logoColor=00A9E0" alt="SolidWorks" />
-  <img src="https://img.shields.io/badge/AutoCAD-161b22?style=for-the-badge&logo=autodesk&logoColor=0696D7" alt="AutoCAD" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=1800&pause=5800&color=58A6FF&vCenter=true&width=420&height=30&lines=%2F%2F+Robotics%2C+Simulation+%26+Control" alt="Robotics, Simulation & Control" />
+</p>
+<p>
+  <img src="https://cdn.simpleicons.org/ros/58A6FF" height="48" alt="ROS 2" title="ROS 2" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/gazebo/F58113" height="48" alt="Gazebo" title="Gazebo" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" height="48" alt="Arduino" title="Arduino" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/labview/labview-original.svg" height="48" alt="LabVIEW" title="LabVIEW" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/siemens/009999" height="48" alt="Siemens PLCs" title="Siemens PLCs" />
+</p>
+
+<br>
+
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=1800&pause=6200&color=58A6FF&vCenter=true&width=420&height=30&lines=%2F%2F+Platforms%2C+IDEs+%26+CAD" alt="Platforms, IDEs & CAD" />
+</p>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="48" alt="Linux" title="Linux" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" height="48" alt="Ubuntu" title="Ubuntu" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" height="48" alt="Windows 11" title="Windows 11" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="48" alt="VS Code" title="VS Code" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="48" alt="Git" title="Git" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/github/8B949E" height="48" alt="GitHub" title="GitHub" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" height="48" alt="GitHub Actions" title="GitHub Actions" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/overleaf/47A141" height="48" alt="Overleaf" title="Overleaf" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/latex/008080" height="48" alt="LaTeX" title="LaTeX" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" height="48" alt="SQLite" title="SQLite" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/deepnote/3793EF" height="48" alt="Deepnote" title="Deepnote" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/dassaultsystemes/0078D4" height="48" alt="SolidWorks (Dassault Systèmes)" title="SolidWorks" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/autodesk/0696D7" height="48" alt="AutoCAD (Autodesk)" title="AutoCAD" />
 </p>
