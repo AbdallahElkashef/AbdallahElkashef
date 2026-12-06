@@ -21,9 +21,9 @@ jobs:
       - name: Generate koi
         uses: yalongwastaken/git-koi@v1
         with:
-          body: white
-          size: 256x256
-          scale: 2
+          body: asagi
+          size: 768x256
+          scale: 1
           output-dir: koi
 
       - name: Commit the koi if it changed
